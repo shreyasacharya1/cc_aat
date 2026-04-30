@@ -1,0 +1,44 @@
+The old error is in the log history — the HMR update at 12:15 applied the fix. The user needs to refresh the browser. Let me commit the fix and provide final instructions:
+
+Ran command: `git add . ; git commit -m "fix: move useDropzone hook before early returns to fix React hook ordering"`
+
+---
+
+## ✅ Project Complete & Running!
+
+### 🌐 Access Your App
+| Service | URL |
+|---------|-----|
+| **Frontend** | http://localhost:5173 |
+| **Backend API** | http://localhost:8000 |
+| **API Docs** | http://localhost:8000/docs |
+
+### 📋 How to Use
+1. Open **http://localhost:5173** in your browser
+2. Click **"Try Sample Dataset"** — loads 578 AI research papers
+3. You'll land on the **Dashboard** with 5 tabs to explore:
+   - **Overview** — KPI cards, line/bar/pie charts, word cloud
+   - **Trends** — Growth rates, heat scores, network graph, heatmap
+   - **AI Insights** — Predictions, project domains, momentum leaders
+   - **Keywords** — Sortable/filterable table of all extracted keywords
+   - **Recommendations** — Type any topic (e.g. "deep learning") for suggestions
+
+### 📁 Project Structure
+```
+d:\RESEARCH\
+├── backend/          → Python FastAPI (port 8000)
+│   ├── app/main.py         → API endpoints
+│   ├── app/services/       → NLP, analytics, insights, recommendations
+│   └── app/utils/          → Data validation, sample dataset generator
+├── frontend/         → React + Vite (port 5173)
+│   ├── src/pages/          → Landing + Dashboard pages
+│   └── src/components/     → 8 visualization components
+├── README.md
+└── .gitignore
+```
+
+### 🔧 Git
+- **User**: Sohan R (`sohanr.cs23@bmsce.ac.in`)
+- **2 commits** on `main` branch
+
+> **Note**: If the dashboard shows a blank page, just **refresh the browser** (Ctrl+R) — the HMR fix has been applied.
